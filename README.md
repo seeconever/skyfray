@@ -1,43 +1,22 @@
 # SKYFRAY
 
-[Play SKYFRAY in your browser](https://seeconever.github.io/skyfray/)
+[Play in your browser](https://seeconever.github.io/skyfray/) · Desktop Chrome or Edge with hardware acceleration
 
-Ride the Drifter across the Sundered Isle, jump over the market roofs and steer your kite to a landing. Fifteen rival pilots are looking for the same treasure. Stay inside the moving circle and be the **Last One Flying**.
+![Flying a striped kite above Lanternmarket on Sundered Isle](lanternmarket.webp)
 
-Choose **Build** or **No-Build** and a difficulty, then select **Play solo**. A round lasts about eight minutes. The other pilots run locally in your browser. You can spectate after elimination or start again immediately.
+Jump from the Drifter, loot the market and race the closing sky. Outlast 15 local bots in an eight-minute solo match. Choose **Build** or **No-Build** and one of three difficulties. Try **Wind Trials** in Practice, or visit the **Locker** for six Frayers, styles, kites, multitools and emotes.
 
-## Your first drop
-
-- Press Space to jump. Press it again for an early glide, or let the kite deploy automatically. Look for glowing chests in Lanternmarket and along the stream.
-- Use E to open a chest, then pick up what you want. Ammo and materials collect automatically. Watch the white circle on the map for the next safe area.
-- In Build, use the multitool on trees, stones, carts and furnishings. The bright ring awards bonus materials. A cyan blueprint shows where you can build. Removing the last support brings down the pieces above.
-- Try **Practice** for a timed run through the eight Wind Trials targets. Open the **Locker** to meet Pip, Juniper, Keel, Cinder, Lumen and Tern. Drag the preview to turn it.
-
-## Desktop controls
-
-| Action | Default |
+| Action | Default controls |
 | --- | --- |
-| Move and look | WASD and mouse |
-| Jump, mantle, drop or open kite | Space |
-| Sprint or dive | Shift |
-| Crouch or slide while sprinting | C or left Ctrl |
-| Interact | E |
-| Select a slot or the multitool | 1–5 or 0, mouse wheel to cycle |
+| Move, look, sprint, slide | WASD, mouse, Shift, C or Ctrl |
+| Drop, glide, jump, mantle | Space · Shift to dive |
 | Use, aim, reload, swap shoulder | Left click, right click, R, V |
-| Inventory | Tab, drag to reorder or drop |
-| Drop the current stack | G |
-| Toggle building | Q |
-| Wall, floor, ramp, roof | F1, F2, F3, F4 |
-| Change material or place pieces | R or hold left click |
-| Map and marker | M, click the map to mark a spot |
-| Emotes | B, then click or press 1–8 |
-| Pause, hide HUD, fullscreen | Esc, H, F |
-| Spectator free camera | J, WASD, Space up and C down |
+| Open or collect, drop item | E, G |
+| Multitool, slots, inventory | 0, 1–5 or wheel, Tab |
+| Build, choose piece, change material | Q, F1–F4, R · Left click to place |
+| Map, mark, clear | M, click, right-click |
+| Emotes, pause, spectate freely | B, Esc, J |
 
-In Practice, Q swaps shoulders and E also aims. If your browser declines mouse capture, drag to look or use the arrow keys and Enter. Open **Settings** for graphics, volume, sensitivity and key bindings.
+## Credits
 
-## Playing on desktop
-
-Use Chrome or Edge with hardware acceleration. The game uses WebGPU with a WebGL2 fallback. Try Medium or Low on integrated graphics. Your Locker choices, settings and practice best are saved locally when browser storage is available.
-
-SKYFRAY uses Three.js, Blender and original artwork, animation and synthesized audio. It is an independent project with no affiliation to Epic Games.
+Made with GPT-6.3 Astra, three.js and Blender.

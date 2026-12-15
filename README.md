@@ -16,6 +16,11 @@ Jump from the Drifter, loot the market and race the closing sky. Outlast 15 loca
 | Build, choose piece, change material | Q, F1–F4, R · Left click to place |
 | Map, mark, clear | M, click, right-click |
 | Emotes, pause, spectate freely | B, Esc, J |
+| Hide HUD, free camera, cycle game speed | H, F8, P |
+
+**First solo match** · Pick a quiet roof, find a chest and use a shield vial before crossing the market. Watch side doors as you leave a shop. A close encounter can end quickly.
+
+**Filming** · Showcase skips straight to the dive. In free camera use WASD, Space and C to fly. Hold Shift to speed up or X to creep. Adjust speed with the wheel or − and =. Use [ and ] for field of view. P cycles 1×, 0.5× and 0.25×. Your Frayer stays in the match.
 
 ## Credits
 

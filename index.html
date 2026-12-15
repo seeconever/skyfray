@@ -7,15 +7,15 @@
   <meta name="application-name" content="SKYFRAY">
   <meta property="og:title" content="SKYFRAY">
   <meta property="og:site_name" content="SKYFRAY">
-  <meta name="description" content="A third-person time trial above the clouds. Explore Lanternmarket, switch shoulders and clear eight wind targets with the Gale Rifle.">
+  <meta name="description" content="Ride the Drifter into a solo battle royale on the Sundered Isle, or train in Lanternmarket.">
   <title>SKYFRAY</title>
   <link rel="icon" href="/skyfray/mark.svg" type="image/svg+xml">
-  <script type="module" crossorigin src="/skyfray/assets/index-BBohvLJh.js"></script>
-  <link rel="stylesheet" crossorigin href="/skyfray/assets/index-Qbxg4jrP.css">
+  <script type="module" crossorigin src="/skyfray/assets/index-C1MEO_Mp.js"></script>
+  <link rel="stylesheet" crossorigin href="/skyfray/assets/index-CX2r6NJS.css">
 </head>
 <body>
   <main id="stage">
-    <canvas id="view" aria-label="SKYFRAY third-person training course"></canvas>
+    <canvas id="view" aria-label="SKYFRAY battle royale"></canvas>
     <div id="hud">
       <header class="brand">
         <img src="/skyfray/mark.svg" alt="" width="50" height="50">
@@ -38,6 +38,15 @@
       </section>
       <div id="keytips"><kbd>Shift</kbd> Sprint <kbd>Space</kbd> Jump <kbd>C</kbd> Slide <kbd>Q</kbd> Shoulder <kbd>R</kbd> Reload</div>
     </div>
+    <div id="match" hidden>
+      <div id="wound"></div><div id="feed"></div>
+      <div id="radar"><canvas id="map" width="600" height="600"></canvas><div><b id="phase"></b><b id="left"></b></div></div>
+      <div id="hint"></div>
+      <div id="vitals"><div id="stock"></div><div id="bars"></div></div>
+      <div id="loadout"><div id="active"></div><div id="belt"></div><div id="guide"></div></div>
+      <div id="bagInfo"><small>Drag to rearrange</small><p id="reserve"></p><div id="discard">Drop item here</div></div>
+      <div id="mapInfo">Click to mark   ·   M to close</div>
+    </div>
     <div id="overlay">
       <div id="actions">
         <button id="mute" aria-label="Mute audio" title="Toggle sound (M)">
@@ -54,6 +63,7 @@
         <div id="stats"></div>
         <div id="buttons">
           <button id="play" disabled>Loading island…</button>
+          <button id="practice">Practice</button><button id="home" hidden>Menu</button>
           <button id="reset" hidden>Restart</button>
         </div>
         <small id="best"></small>

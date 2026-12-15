@@ -9,13 +9,13 @@
   <meta property="og:site_name" content="SKYFRAY">
   <meta property="og:image" content="https://seeconever.github.io/skyfray/horizon.webp">
   <meta property="og:description" content="Ride the Drifter, land in Lanternmarket and outlast the breakup.">
-  <meta name="description" content="Race the clock in Wind Trials, a playable journey through the floating streets of Lanternmarket.">
+  <meta name="description" content="A solo battle royale above the clouds. Outfly 15 rivals on the floating streets of Lanternmarket.">
   <title>SKYFRAY</title>
   <link rel="icon" href="/skyfray/mark.svg" type="image/svg+xml">
   <link rel="preload" href="/skyfray/horizon@half.webp" as="image">
   <style>body{background:#162843;margin:0}#boot{text-align:center;color:#fffbeb;letter-spacing:-.08em;text-shadow:0 .06em #142039;background:linear-gradient(130deg,#120d2c99,#16324355),url(/skyfray/horizon@half.webp) 50%/cover;place-content:center;font:italic 1000 8vw/.95 Arial Black,Arial,sans-serif;display:grid;position:fixed;inset:0}#boot small{text-transform:uppercase;letter-spacing:.18em;margin-top:1.55rem;font:800 .95rem Segoe UI,sans-serif}#boot i{background:linear-gradient(90deg,#0000,#ffda76,#0000);width:10vw;height:4px;margin-top:1rem;animation:1.65s ease-in-out infinite alternate drift}@keyframes drift{to{transform:translate(235%)}}</style>
-  <script type="module" crossorigin src="/skyfray/assets/index-CUbvMugg.js"></script>
-  <link rel="stylesheet" crossorigin href="/skyfray/assets/index-qixIimxX.css">
+  <script type="module" crossorigin src="/skyfray/assets/index-BlhUrERC.js"></script>
+  <link rel="stylesheet" crossorigin href="/skyfray/assets/index-D5Owmqe9.css">
 </head>
 <body>
   <main id="stage">
@@ -53,6 +53,11 @@
     </div>
     <div id="overlay">
       <div id="wordmark"><img src="/skyfray/mark.svg" alt="">Skyfray</div>
+      <div id="nav">
+        <button id="locker" hidden class="dark">Locker</button>
+        <button id="settings" class="dark">Settings</button>
+        <button id="help" class="dark">How to play</button>
+      </div>
       <div id="actions">
         <label class="picker">Graphics <select id="quality" title="Changing graphics reloads the island"><option>Low</option><option>Medium</option><option>High</option><option>Ultra</option></select></label>
         <button id="mute" aria-label="Mute audio" title="Toggle sound (M)">
@@ -67,9 +72,10 @@
         <h2 id="heading">Wind trials</h2>
         <p id="subtitle">Clear all 8 targets as fast as you can.</p>
         <div id="stats"></div>
+        <div id="solo"><label>Mode <button id="rules">Build</button></label><label>Difficulty <button id="level">Normal</button></label></div>
         <div id="buttons">
           <button id="play" disabled>Loading island…</button>
-          <button id="practice" class="dark">Wind Trials</button>
+          <button id="practice" class="dark">Practice <small>Wind Trials</small></button>
           <button id="watch" class="dark" hidden>Spectate</button>
           <button id="home" hidden>Menu</button>
           <button id="reset" hidden>Restart</button>
@@ -82,6 +88,13 @@
         <span><kbd>B</kbd> Emote</span><span><kbd>Esc</kbd> Pause</span>
       </footer>
     </div>
+    <section id="drawer" hidden>
+      <small id="eyebrow">SKYFRAY</small><h2 id="drawerTitle"></h2>
+      <div id="options"></div>
+      <button class="dark" id="back">Done</button>
+    </section>
+    <div id="wheel" hidden></div>
+    <div id="reviewAI" hidden></div>
     <div id="boot">SKYFRAY<small id="status">Sailing to Lanternmarket</small><i></i></div>
     <div id="error" hidden role="alert"></div>
     <noscript>Enable JavaScript to play SKYFRAY.</noscript>

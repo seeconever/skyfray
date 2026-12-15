@@ -1,29 +1,71 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SKYFRAY</title>
-<meta name="description" content="SKYFRAY: a free battle royale with building, playable in your browser. Coming soon.">
-<meta name="theme-color" content="#0b1b33">
-<style>
-  html,body{margin:0;height:100%}
-  body{display:grid;place-items:center;font-family:system-ui,Segoe UI,sans-serif;color:#fff;
-    background:linear-gradient(180deg,#0b1b33 0%,#1f4f86 55%,#f08a3c 100%)}
-  main{text-align:center;padding:24px}
-  h1{font-size:clamp(48px,12vw,140px);margin:0;letter-spacing:.04em;font-weight:900;transform:skewX(-8deg);
-    background:linear-gradient(90deg,#9fe0ff,#ffb067);-webkit-background-clip:text;background-clip:text;color:transparent;
-    filter:drop-shadow(0 6px 0 rgba(0,0,0,.25))}
-  p{font-size:clamp(16px,2.4vw,22px);opacity:.9;margin:.6em 0 0}
-  .soon{display:inline-block;margin-top:28px;padding:10px 22px;border-radius:999px;background:rgba(255,255,255,.14);
-    border:1px solid rgba(255,255,255,.35);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:14px}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#122f43">
+  <meta name="application-name" content="SKYFRAY">
+  <meta property="og:title" content="SKYFRAY">
+  <meta property="og:site_name" content="SKYFRAY">
+  <meta name="description" content="A third-person time trial above the clouds. Explore Lanternmarket, switch shoulders and clear eight wind targets with the Gale Rifle.">
+  <title>SKYFRAY</title>
+  <link rel="icon" href="/skyfray/mark.svg" type="image/svg+xml">
+  <script type="module" crossorigin src="/skyfray/assets/index-BBohvLJh.js"></script>
+  <link rel="stylesheet" crossorigin href="/skyfray/assets/index-Qbxg4jrP.css">
 </head>
 <body>
-<main>
-  <h1>SKYFRAY</h1>
-  <p>A battle royale with building, playable in your browser.</p>
-  <span class="soon">Coming soon</span>
-</main>
+  <main id="stage">
+    <canvas id="view" aria-label="SKYFRAY third-person training course"></canvas>
+    <div id="hud">
+      <header class="brand">
+        <img src="/skyfray/mark.svg" alt="" width="50" height="50">
+        <div><h1>SKYFRAY</h1><small id="location">Lanternmarket</small></div>
+      </header>
+      <div id="compass"><div id="ticks"></div></div>
+      <section id="score" class="plate">
+        <svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15"/><circle cx="18" cy="18" r="9"/><circle cx="18" cy="18" r="2" fill="currentColor"/></svg>
+        <div><small>Targets</small><strong id="count">0 / 8</strong></div>
+        <div><small>Time</small><strong id="time">0:00.0</strong></div>
+      </section>
+      <div id="reticle"><i></i><i></i><i></i><i></i><b></b></div>
+      <div id="marker"></div><div id="damage"></div>
+      <div id="notice"></div>
+      <div id="bearing" hidden>➤</div>
+      <div id="reload" hidden>Reloading<div><div id="progress"></div></div></div>
+      <section id="weapon" class="plate">
+        <div><small>Gale Rifle</small><strong><span id="ammo">30</span><em> / ∞</em></strong></div>
+        <div id="mag"></div>
+      </section>
+      <div id="keytips"><kbd>Shift</kbd> Sprint <kbd>Space</kbd> Jump <kbd>C</kbd> Slide <kbd>Q</kbd> Shoulder <kbd>R</kbd> Reload</div>
+    </div>
+    <div id="overlay">
+      <div id="actions">
+        <button id="mute" aria-label="Mute audio" title="Toggle sound (M)">
+          <svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path id="waves" d="M15 8q4 4 0 8m3-11q7 7 0 14"/></svg>
+        </button>
+        <button id="full" aria-label="Fullscreen" title="Fullscreen (F)">
+          <svg viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></svg>
+        </button>
+      </div>
+      <section id="card">
+        <div id="flag">Training grounds</div>
+        <h2 id="heading">Wind trials</h2>
+        <p id="subtitle">Clear all 8 targets as fast as you can.</p>
+        <div id="stats"></div>
+        <div id="buttons">
+          <button id="play" disabled>Loading island…</button>
+          <button id="reset" hidden>Restart</button>
+        </div>
+        <small id="best"></small>
+      </section>
+      <footer id="controls">
+        <span><kbd>WASD</kbd> Move</span><span><kbd>Mouse</kbd> Look</span>
+        <span><kbd>LMB</kbd> Fire</span><span><kbd>RMB</kbd> Aim</span><span><kbd>R</kbd> Reload</span>
+        <span><kbd>Esc</kbd> Pause</span>
+      </footer>
+    </div>
+    <div id="error" hidden role="alert"></div>
+    <noscript>Enable JavaScript to play SKYFRAY.</noscript>
+  </main>
 </body>
 </html>

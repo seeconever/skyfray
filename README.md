@@ -8,7 +8,7 @@ Jump from the Drifter, loot the market and race the closing sky. Outlast 15 loca
 
 | Action | Default controls |
 | --- | --- |
-| Move, look, sprint, slide | WASD, mouse, Shift, C or Ctrl |
+| Move, look, sprint, crouch or slide | WASD, mouse, Shift, Ctrl or C |
 | Drop, glide, jump, mantle | Space · Shift to dive |
 | Use, aim, reload, swap shoulder | Left click, right click, R, V |
 | Open or collect, drop item | E, G |
@@ -18,6 +18,8 @@ Jump from the Drifter, loot the market and race the closing sky. Outlast 15 loca
 | Emotes, pause, spectate freely | B, Esc, J |
 | Hide HUD, free camera, cycle game speed | H, F8, P |
 | Camera presets while flying freely | 1 Drifter · 2 street · 3 pagoda · 4 pond · 5 windmill · 6 storm |
+
+**Fullscreen** · Allow keyboard capture when prompted. Tap Esc to pause or hold Esc to leave fullscreen. F toggles fullscreen. In a window, use C to avoid browser shortcuts. You can turn off automatic fullscreen in Settings.
 
 **First solo match** · Pick a quiet roof, find a chest and use a shield vial before crossing the market. Watch side doors as you leave a shop. A close encounter can end quickly.
 
